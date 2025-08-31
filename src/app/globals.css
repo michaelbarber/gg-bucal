@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+/* Brand Variables */
+:root {
+  --background: #ffffff;
+  --foreground: #2E383A; /* Brand dark tone */
+
+  /* Brand Colors */
+  --color-primary-1: #F7F199;
+  --color-primary-2: #B8CFBD;
+  --color-primary-3: #2E383A;
+
+  --color-secondary-1: #FBF6F3;
+  --color-secondary-2: #F3FFFF;
+
+  /* Typography */
+  --font-title: "Qimano Reuman Sans Heavy", sans-serif;
+  --font-body: "Inter", "Aileron", sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-body);
+  --font-heading: var(--font-title);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-title);
+  color: var(--color-primary-3);
+}
